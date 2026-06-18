@@ -1,0 +1,6 @@
+{
+  "name": "Aurelius Tailors",
+  "description": "A premium, bespoke tailoring and made-to-measure outerwear experience for modern professionals and occasion dressers, styled in space-grotesk typography with a high-end luxury aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
